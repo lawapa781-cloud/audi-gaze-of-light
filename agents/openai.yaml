@@ -1,0 +1,4 @@
+interface:
+  display_name: "一束光，画出一个品牌"
+  short_description: "从品牌名设计光线短片，完成分镜、豆包生图提示词和本地合成"
+  default_prompt: "请用 $audi-gaze-of-light 给我指定的品牌做一支光线短片，从创意一直做到本地合成。"
